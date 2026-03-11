@@ -1,0 +1,18 @@
+{
+  "resourceType": "FeatureDefinition",
+  "id": "au-ps-actor-producer",
+  "url": "http://hl7.org.au/fhir/ps/FeatureDefinition/au-ps-actor-producer",
+  "identifier": [
+    {
+      "system": "http://hl7.org.au/fhir/ps/FeatureDefinition",
+      "value": "au-ps-actor-producer"
+    }
+  ],
+  "version": "1.0.0",
+  "name": "AUPSActorProducer",
+  "title": "AU PS Actor Producer",
+  "status": "active",
+  "description": "This feature indicates that the system that produced the document is an AU PS Producer, conforming to the requirements defined in the AU PS Producer actor definition.",
+  "valueType": "boolean",
+  "contextDefinition": "The context for this feature is an AU Patient Summary document Bundle. When true, it asserts that the producing system conforms to the AU PS Producer actor requirements."
+}
